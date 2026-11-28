@@ -14,7 +14,7 @@
 - 👁️ Production computer vision: face recognition (0% to 97%), truck plate OCR (60% to 94%), edge inference on NVIDIA Jetson
 - 🎓 B.Sc. in Statistics, Universitas Sebelas Maret (2026)
 - 🛠️ Backend and infrastructure for ML: FastAPI, Docker, Linux, PostgreSQL/MySQL, CI/CD
-- ✍️ I write about AI engineering and self-hosting at [my-name-is.evanhfw.my.id/blog](https://my-name-is.evanhfw.my.id/blog/)
+- ✍️ I write about AI engineering and self-hosting at [hello.evanhfw.my.id/blog](https://hello.evanhfw.my.id/blog/)
 - 💡 Open to **AI Engineering, Computer Vision, and ML Platform** roles
 
 ---
